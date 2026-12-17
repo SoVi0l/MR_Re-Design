@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: Mirror
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u0417\u0435\u0440\u043A\u0430\u043B\u043E"
+  placement: 1
+  prefab: {fileID: 1340392281574260040, guid: ea82f2e6c836cfc4c9db16aba18ca7fd, type: 3}
+  preview: {fileID: 6616010478021915523, guid: 653991f3ab62a2c47bbd5c9100751ce8, type: 3}

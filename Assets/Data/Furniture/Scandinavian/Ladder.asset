@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: Ladder
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u041B\u0435\u0441\u0442\u043D\u0438\u0446\u0430-\u0441\u0442\u0435\u043B\u043B\u0430\u0436"
+  placement: 0
+  prefab: {fileID: 2683356023056866862, guid: d935554c7f592594db2455e8183c711a, type: 3}
+  preview: {fileID: -1117839121499051942, guid: 411dd53f1f8ab20428c4a46947a70485, type: 3}

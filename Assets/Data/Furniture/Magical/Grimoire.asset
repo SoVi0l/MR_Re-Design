@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: Grimoire
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u041F\u044E\u043F\u0438\u0442\u0440 \u0441 \u043A\u043D\u0438\u0433\u043E\u0439"
+  placement: 0
+  prefab: {fileID: 6723651527733216851, guid: c78836034f29e94429b98dc4fb28ccc4, type: 3}
+  preview: {fileID: -7680545810485591550, guid: 90dec81b56e2ea94193decd9786d9391, type: 3}

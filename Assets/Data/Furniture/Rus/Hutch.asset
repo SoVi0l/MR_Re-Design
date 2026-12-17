@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: Hutch
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u0420\u0430\u0441\u043F\u0438\u0441\u043D\u043E\u0439 \u0431\u0443\u0444\u0435\u0442"
+  placement: 0
+  prefab: {fileID: 3501946059200257892, guid: 4c885062a81cf1c4a88323d7bcf0d600, type: 3}
+  preview: {fileID: 3115550511625046985, guid: f9680411d38d0c34eb60b3577f6d9876, type: 3}

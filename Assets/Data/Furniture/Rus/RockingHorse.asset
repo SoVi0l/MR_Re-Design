@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: RockingHorse
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u041A\u043E\u043D\u044C-\u043A\u0430\u0447\u0430\u043B\u043A\u0430"
+  placement: 0
+  prefab: {fileID: 1913706097888230101, guid: 5103e9848da35924da5663db2f1dd3da, type: 3}
+  preview: {fileID: -7183836553941962777, guid: f6009db32a0bf3d42991efd88b650919, type: 3}

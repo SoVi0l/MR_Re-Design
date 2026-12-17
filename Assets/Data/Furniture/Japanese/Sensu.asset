@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: Sensu
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u041D\u0430\u0441\u0442\u0435\u043D\u043D\u044B\u0439 \u0432\u0435\u0435\u0440"
+  placement: 1
+  prefab: {fileID: 1567275067763005238, guid: be466e9d848bbad4eb226d77246a698d, type: 3}
+  preview: {fileID: 3175725113985403329, guid: 04aec1a87b1863f4999777f260b3429c, type: 3}

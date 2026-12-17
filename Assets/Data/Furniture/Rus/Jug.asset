@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: Jug
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u041A\u0443\u0432\u0448\u0438\u043D"
+  placement: 2
+  prefab: {fileID: 8674662608071586304, guid: 4c3f6105c2600384990521416ca89a2e, type: 3}
+  preview: {fileID: 331512335109183910, guid: 8198b32c429a2214faf2a1b9a974ab9d, type: 3}

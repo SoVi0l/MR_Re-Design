@@ -1,0 +1,135 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &6985117790737292921
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      propertyPath: m_Name
+      value: Coral
+      objectReference: {fileID: 0}
+    - target: {fileID: 2362411745829544372, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5221049138462058144}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 837128566221917856}
+  m_SourcePrefab: {fileID: 100100000, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+--- !u!1 &7796142510877008680 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 6eab54703abd3bb48b5c8babdb767082, type: 3}
+  m_PrefabInstance: {fileID: 6985117790737292921}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &5221049138462058144
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7796142510877008680}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &837128566221917856
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7796142510877008680}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70355cfc5579eec4989aeb6e025a00bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.ImportedMotion
+  clips:
+  - {fileID: 7400000, guid: 38b89007739b7d24ca66a105e413ae7e, type: 2}
+  - {fileID: 7400000, guid: cf65ba7da6d05b34e9e5d7e0af26e535, type: 2}
+  - {fileID: 7400000, guid: 8643485d0356425459e901f0f18bbc45, type: 2}
+  - {fileID: 7400000, guid: 4f2713ebf661b7542967d7073a5db4c5, type: 2}
+  - {fileID: 7400000, guid: c5a4feb7749e74249be0b128b7c9491d, type: 2}
+  - {fileID: 7400000, guid: 2585da487ec5d0e42a0331a7bfa72fdf, type: 2}
+  - {fileID: 7400000, guid: ed7fce62bd425624f86de6157b2e16e0, type: 2}
+  - {fileID: 7400000, guid: 7e9f80acf4f339245a735633bf435b2d, type: 2}
+  - {fileID: 7400000, guid: 759356a93456a93488258a2cf91beaa9, type: 2}
+  - {fileID: 7400000, guid: abd350e975b35f248a9d110b7471e2a5, type: 2}
+  - {fileID: 7400000, guid: 509b74952ff853b429405e0d651b8492, type: 2}
+  - {fileID: 7400000, guid: 6e48a9e4b919c884c9c2e9aaee277b2d, type: 2}
+  - {fileID: 7400000, guid: 8df1364788ed7954dac8fa81023377a7, type: 2}
+  - {fileID: 7400000, guid: 52d8b80d30d0e3b4f81ce5e9c82bcf6b, type: 2}
+  - {fileID: 7400000, guid: 41e49c2178721874ab990c7635ed2db2, type: 2}
+  - {fileID: 7400000, guid: 801532e0d20c9c14e93a3e1918befcd9, type: 2}
+  - {fileID: 7400000, guid: 2ee111240aa8c9643b01110c235bf727, type: 2}
+  - {fileID: 7400000, guid: 8e932688c00ba2448bce207e8bdf1df3, type: 2}
+  - {fileID: 7400000, guid: 7f458e6163f064c49974e6be97f30f18, type: 2}
+  - {fileID: 7400000, guid: ade6353efdaaceb4ea4c4d31d22f39a5, type: 2}
+  - {fileID: 7400000, guid: 245df40b0c25e9a498acfd1592537493, type: 2}
+  - {fileID: 7400000, guid: ab31bdb5ad077aa45b333df5866c5b90, type: 2}
+  - {fileID: 7400000, guid: 0e54843033fb5dd47aacc42171d979ee, type: 2}
+  - {fileID: 7400000, guid: e373dff8e0f74c446aef173dbcbf3ebf, type: 2}
+  - {fileID: 7400000, guid: d4c41eea44fdaff4ba0d5acf1b5068fc, type: 2}
+  - {fileID: 7400000, guid: 977d3cc646c25cb4e80ac8a6640f688e, type: 2}

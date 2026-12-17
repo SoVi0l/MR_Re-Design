@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: Glasshouse
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u041C\u0438\u043D\u0438-\u043E\u0440\u0430\u043D\u0436\u0435\u0440\u0435\u044F"
+  placement: 0
+  prefab: {fileID: 6973921693370636648, guid: 3264dc07b938f654ab1b23db11c4ba40, type: 3}
+  preview: {fileID: -7848638682347258781, guid: 78539884858413e41ab856b9a983afa7, type: 3}

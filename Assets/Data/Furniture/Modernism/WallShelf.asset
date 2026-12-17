@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: WallShelf
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u041F\u043E\u043B\u043A\u0430 \xAB\u0420\u0438\u0442\u043C\xBB"
+  placement: 1
+  prefab: {fileID: 4530405351998547474, guid: c67f0e5a72112be45a5c5d9586277b3f, type: 3}
+  preview: {fileID: 4405944482535983211, guid: fb3d8438effdc1740a137832ee796059, type: 3}

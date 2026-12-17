@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6020638bce685db4f9f628784d39bfcf, type: 3}
+  m_Name: GrayboxRus
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.StyleData
+  displayName: "\u0420\u0443\u0441\u044C"
+  previewColor: {r: 0.92156863, g: 0.76862746, b: 0.21960784, a: 1}
+  models:
+  - {fileID: 11400000, guid: b9f83eff78cbdac40a4cfd78e3562780, type: 2}
+  - {fileID: 11400000, guid: fad6a08e7a19b8e41a00c838a2a2097e, type: 2}
+  - {fileID: 11400000, guid: 9e8ff21e5c3e8c24ab07122f09225bc3, type: 2}
+  - {fileID: 11400000, guid: f1a319b5c633e1c44b3362ec6f4655da, type: 2}
+  - {fileID: 11400000, guid: b7554f499280c3649a8fe2297266e1e6, type: 2}
+  - {fileID: 11400000, guid: 41a0874311ef67242aa08d951db5b62b, type: 2}
+  - {fileID: 11400000, guid: a2503160c60726342bb64b9788137dca, type: 2}
+  - {fileID: 11400000, guid: 31d92b024199b6c43bb47f83604a094e, type: 2}
+  - {fileID: 11400000, guid: a477dc57f2085b64ba41d4cd04bece02, type: 2}
+  - {fileID: 11400000, guid: 6b69a9b2dc882ef41976cdd6c0437371, type: 2}
+  - {fileID: 11400000, guid: 2d595104570d8c848a7ae0bb206af58b, type: 2}
+  - {fileID: 11400000, guid: 1884cce4a4c068e4493231feec1b6480, type: 2}

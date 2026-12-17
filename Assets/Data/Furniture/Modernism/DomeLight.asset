@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: DomeLight
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u0422\u043E\u0440\u0448\u0435\u0440 \xAB\u041A\u0443\u043F\u043E\u043B\xBB"
+  placement: 0
+  prefab: {fileID: 2252079029867728298, guid: f70f01f2e74e16847bbc08f5bd404ea2, type: 3}
+  preview: {fileID: 9099282534182364356, guid: 39864e240d833914cb92a05cd35684d6, type: 3}

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: HyggeBed
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u041A\u0440\u043E\u0432\u0430\u0442\u044C \u0441 \u043F\u043B\u0435\u0434\u043E\u043C"
+  placement: 0
+  prefab: {fileID: 3191602709229368292, guid: c6ecc7bdedbd6144f810efbc3d362e7a, type: 3}
+  preview: {fileID: 553669738871929055, guid: 7d9fb30c280834f46aa3922dcaf0d26b, type: 3}

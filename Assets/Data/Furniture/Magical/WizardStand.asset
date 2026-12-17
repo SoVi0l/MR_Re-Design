@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: WizardStand
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u0412\u0435\u0448\u0430\u043B\u043A\u0430 \u0441\u043E \u0448\u043B\u044F\u043F\u043E\u0439"
+  placement: 0
+  prefab: {fileID: 6788507787030722215, guid: ac153e1bf935df74f82d71b38e083d9e, type: 3}
+  preview: {fileID: 434656173684872024, guid: fa07509c52d3d6e418797b3db2d769d9, type: 3}

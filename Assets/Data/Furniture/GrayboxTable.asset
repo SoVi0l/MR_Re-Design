@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: GrayboxTable
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u0421\u0442\u043E\u043B"
+  placement: 0
+  prefab: {fileID: 5825247823652161945, guid: ebb04bfad4ff7b04d9a68a4dac69bccb, type: 3}
+  preview: {fileID: -2479432180447587458, guid: 2ad82847c0cd2694ea9ca21689d1b927, type: 3}

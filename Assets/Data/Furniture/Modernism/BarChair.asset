@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: BarChair
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u0411\u0430\u0440\u043D\u044B\u0439 \u0441\u0442\u0443\u043B"
+  placement: 0
+  prefab: {fileID: 6769041323597152289, guid: 106c76a3384367c4caf412a317cb4069, type: 3}
+  preview: {fileID: 3064454913287919739, guid: 6a169f4b3b7efd2459f8b1ffb9e973ea, type: 3}

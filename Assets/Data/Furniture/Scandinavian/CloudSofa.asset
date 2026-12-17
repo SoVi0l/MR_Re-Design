@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: CloudSofa
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u0414\u0438\u0432\u0430\u043D \xAB\u041E\u0431\u043B\u0430\u043A\u043E\xBB"
+  placement: 0
+  prefab: {fileID: 8693682677002702930, guid: f33d0f3e1d750394abc804cecd410c76, type: 3}
+  preview: {fileID: -8703113298011006017, guid: f67268b46f8bed7478ba8cf0af2e99b0, type: 3}

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6477ef00de1df554c9a5c6dbddfa9044, type: 3}
+  m_Name: Luna
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.FurnitureData
+  displayName: "\u041A\u0443\u0448\u0435\u0442\u043A\u0430 \xAB\u041B\u0443\u043D\u0430\xBB"
+  placement: 0
+  prefab: {fileID: 2403236282358979692, guid: b6b318e2e8e70d24692adbf5292fbd30, type: 3}
+  preview: {fileID: 5555190653351998764, guid: 2fe53303a5bae5940a6b44539e1d7f4a, type: 3}

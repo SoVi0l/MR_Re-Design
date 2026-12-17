@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6020638bce685db4f9f628784d39bfcf, type: 3}
+  m_Name: GrayboxScandinavian
+  m_EditorClassIdentifier: Assembly-CSharp::ReDesign.Furniture.StyleData
+  displayName: "\u0421\u043A\u0430\u043D\u0434\u0438\u043D\u0430\u0432\u0441\u043A\u0438\u0439"
+  previewColor: {r: 0.4745098, g: 0.7372549, b: 0.9098039, a: 1}
+  models:
+  - {fileID: 11400000, guid: 476a60c1b73440f4d9562ad72649f64d, type: 2}
+  - {fileID: 11400000, guid: a8343569033f1d74a8685c950f435e9c, type: 2}
+  - {fileID: 11400000, guid: 02fadc93ee477ae4e9f4b53c0c917ea5, type: 2}
+  - {fileID: 11400000, guid: 7e3b95db6465fbd4a9de6e18558a0ac0, type: 2}
+  - {fileID: 11400000, guid: 58d665c774cd2c74998a347dfec2a0a0, type: 2}
+  - {fileID: 11400000, guid: 5cf2f986ffa654b4a833ab55f22951b0, type: 2}
+  - {fileID: 11400000, guid: 39abcdf31d1d85a47a67bef8f5f0af76, type: 2}
+  - {fileID: 11400000, guid: 8819ce71b5d69fd4da482b964882b7b3, type: 2}
+  - {fileID: 11400000, guid: 3ceb759f1365ab84d8de9e3a0ca55c85, type: 2}
+  - {fileID: 11400000, guid: 0abc4f08380751340a265936abe338bf, type: 2}
+  - {fileID: 11400000, guid: 9d69ce5977bb90a4bac8ddab3723f64c, type: 2}
+  - {fileID: 11400000, guid: 6438b1d446932a946a2a019eef867827, type: 2}
